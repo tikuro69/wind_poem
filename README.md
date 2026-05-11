@@ -1,5 +1,7 @@
 # Wind Poem
 
+![Wind Poem preview](assets/wind-poem-preview.png)
+
 Wind Poem is a small interactive artwork built with p5.js. A vertical poem rests like dark ink on a pale page, then breaks into dust-like particles when wind passes through it. The wind follows the direction of the mouse movement, and the particles slowly return to their original characters.
 
 ## Features
