@@ -7,7 +7,7 @@ let windFilter;
 let windGain;
 let soundToggleButton;
 let windEnergy = 0;
-let textStr = "山中問答\n白雲深處\n人不知";
+let textStr = "笑而不答\n心自閑";
 let lines;
 let maxLineLength;
 const poemFont = '"Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", serif';
@@ -138,7 +138,7 @@ function createTextParticles() {
 }
 
 function getCharX(columnIndex) {
-    return width / 2 - (lines.length - 1) * (columnGap / 2) + columnIndex * columnGap;
+    return width / 2 + (lines.length - 1) * (columnGap / 2) - columnIndex * columnGap;
 }
 
 function getCharY(rowIndex) {
